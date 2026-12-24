@@ -1,6 +1,8 @@
 # Pro Launcher
 
-Official APK releases of Pro Launcher. All APKs are signed and sourced directly from the Google Play Store, with no modifications.
+Official APK releases of Pro Launcher ([Olauncher](https://github.com/tanujnotes/Olauncher) Pro).
+
+All APKs are signed and sourced directly from the Google Play Store, with no modifications.
 
 ---
 
